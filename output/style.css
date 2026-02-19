@@ -1,0 +1,23 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+#gameCanvas {
+    border: 1px solid black;
+}
+
+.snake {
+    background-color: orange;
+    position: absolute;
+}
+
+.food {
+    background-color: green;
+    width: 10px;
+    height: 10px;
+}
+
+.wall {
+    background-color: gray;
+}
